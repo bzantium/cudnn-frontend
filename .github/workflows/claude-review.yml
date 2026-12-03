@@ -38,6 +38,8 @@ jobs:
             Report correctness bugs, numerical issues, missing tests and documentation mismatches,
             with inline comments on the exact lines. Say plainly when you find nothing.
           use_sticky_comment: true
+          show_full_output: true
           claude_args: |
             --permission-mode default
-            --allowedTools "Read,Grep,Glob,Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh pr comment:*),mcp__github_inline_comment__create_inline_comment"
+            --model claude-opus-5-5
+            --allowedTools "Read,Grep,Glob,Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh pr comment:*),Bash(git diff:*),Bash(git log:*),Bash(git show:*),mcp__github_inline_comment__create_inline_comment"
